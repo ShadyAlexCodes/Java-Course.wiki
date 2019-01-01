@@ -1,5 +1,5 @@
 # Java Course Wiki
-> Warning: Not all information that can be found in this wiki may be accurate, but I will do my best to ensure it is up to date. This may also include little walkthroughs or tutorials. 
+> Warning: This is Wiki was created for personal use and is not intended to be used as `Offical Java Documentation`. If that is what you're looking for please refer to [Offical Java Documentation](https://docs.oracle.com/en/java/)
 
 ## Extra
 Throughout this project, I used the [Jetbrains IntelliJ IDEA](http://jetbrains.com)
